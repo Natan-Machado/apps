@@ -1,0 +1,17 @@
+# Segredos: tokens, links de acesso e IDs das planilhas ficam só neste computador.
+**/Token.gs
+**/FinAppToken.js
+**/CONFIGURAR.txt
+**/.clasp.json
+**/.clasprc.json
+
+# Planilhas de outras pessoas (geradas por tools/nova-pessoa.mjs): dados pessoais e tokens.
+treino/pessoas/
+
+# Gerados / do sistema
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+financeiro/arquivo.txt

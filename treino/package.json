@@ -1,0 +1,9 @@
+{
+  "name": "meu-treino",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tests/dev-server.mjs",
+    "test": "node tests/calc.test.mjs && node tests/api.test.mjs"
+  }
+}

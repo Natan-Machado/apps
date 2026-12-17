@@ -1,0 +1,9 @@
+{
+  "name": "meu-financeiro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tests/dev-server.mjs",
+    "test": "node tests/parser.test.mjs && node tests/api.test.mjs && node tests/virada.test.mjs && node tests/extrato.test.mjs"
+  }
+}
